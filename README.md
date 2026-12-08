@@ -78,28 +78,28 @@ Everything profiled for Euronet Worldwide is published on APIs.io rather than in
 - [Euronet Worldwide Account API](https://apis.io/apis/euronet/euronet-account-api/) — The Account API from Euronet Worldwide — 1 operation(s) for account.
 - [Euronet Worldwide Account Information API](https://apis.io/apis/euronet/euronet-account-information-api/) — The Account Information API from Euronet Worldwide — 1 operation(s) for account information.
 - [Euronet Worldwide Budget Category API](https://apis.io/apis/euronet/euronet-budget-category-api/) — The Budget Category API from Euronet Worldwide — 2 operation(s) for budget category.
-- [Euronet Worldwide Conversions API](https://apis.io/apis/euronet/euronet-conversions-api/) — The Conversions API from Euronet Worldwide — 2 operation(s) for conversions.
 - [Euronet Worldwide Currency Information API](https://apis.io/apis/euronet/euronet-currency-information-api/) — The Currency Information API from Euronet Worldwide — 1 operation(s) for currency information.
 - [Euronet Worldwide Expense API](https://apis.io/apis/euronet/euronet-expense-api/) — The Expense API from Euronet Worldwide — 2 operation(s) for expense.
 - [Euronet Worldwide Friend API](https://apis.io/apis/euronet/euronet-friend-api/) — The Friend API from Euronet Worldwide — 2 operation(s) for friend.
-- [Euronet Worldwide Historic Rates API](https://apis.io/apis/euronet/euronet-historic-rates-api/) — The Historic Rates API from Euronet Worldwide — 2 operation(s) for historic rates.
 - [Euronet Worldwide Invitation API](https://apis.io/apis/euronet/euronet-invitation-api/) — The Invitation API from Euronet Worldwide — 2 operation(s) for invitation.
 - [Euronet Worldwide Invoice API](https://apis.io/apis/euronet/euronet-invoice-api/) — The Invoice API from Euronet Worldwide — 1 operation(s) for invoice.
-- [Euronet Worldwide Monthly Averages API](https://apis.io/apis/euronet/euronet-monthly-averages-api/) — The Monthly Averages API from Euronet Worldwide — 1 operation(s) for monthly averages.
 - [Euronet Worldwide Payments API](https://apis.io/apis/euronet/euronet-payments-api/) — The Payments API from Euronet Worldwide — 3 operation(s) for payments.
 - [Euronet Worldwide Permission API](https://apis.io/apis/euronet/euronet-permission-api/) — The Permission API from Euronet Worldwide — 1 operation(s) for permission.
 - [Euronet Worldwide Permissions API](https://apis.io/apis/euronet/euronet-permissions-api/) — The Permissions API from Euronet Worldwide — 1 operation(s) for permissions.
 - [Euronet Worldwide Purposes Of Payment API](https://apis.io/apis/euronet/euronet-purposesofpayment-api/) — The PurposesOfPayment API from Euronet Worldwide — 1 operation(s) for purposesofpayment.
-- [Euronet Worldwide Quote API](https://apis.io/apis/euronet/euronet-quote-api/) — The Quote API from Euronet Worldwide — 3 operation(s) for quote.
 - [Euronet Worldwide Recipient API](https://apis.io/apis/euronet/euronet-recipient-api/) — The Recipient API from Euronet Worldwide — 3 operation(s) for recipient.
-- [Euronet Worldwide Stats API](https://apis.io/apis/euronet/euronet-stats-api/) — The Stats API from Euronet Worldwide — 1 operation(s) for stats.
 - [Euronet Worldwide Terms API](https://apis.io/apis/euronet/euronet-terms-api/) — The Terms API from Euronet Worldwide — 1 operation(s) for terms.
 - [Euronet Worldwide Tradable Rates API](https://apis.io/apis/euronet/euronet-tradable-rates-api/) — Tradable rates API
 - [Euronet Worldwide Tradeable Currency API](https://apis.io/apis/euronet/euronet-tradeablecurrency-api/) — The TradeableCurrency API from Euronet Worldwide — 1 operation(s) for tradeablecurrency.
-- [Euronet Worldwide Transaction API](https://apis.io/apis/euronet/euronet-transaction-api/) — The Transaction API from Euronet Worldwide — 2 operation(s) for transaction.
 - [Euronet Worldwide Trip API](https://apis.io/apis/euronet/euronet-trip-api/) — The Trip API from Euronet Worldwide — 3 operation(s) for trip.
 - [Euronet Worldwide User API](https://apis.io/apis/euronet/euronet-user-api/) — The User API from Euronet Worldwide — 4 operation(s) for user.
 - [Euronet Worldwide XETA API](https://apis.io/apis/euronet/euronet-xeta-api/) — The XETA API from Euronet Worldwide — 1 operation(s) for xeta.
+- [Euronet Worldwide Alternative Source Exchange Rates API](https://apis.io/apis/euronet/euronet-alternative-source-exchange-rates-api/) — The Alternative Source Exchange Rates API from Euronet Worldwide — 1 operation(s) for alternative source exchange rates.
+- [Euronet Worldwide Bid & Ask Rates (Beta) API](https://apis.io/apis/euronet/euronet-bid-ask-rates-beta-api/) — The Bid & Ask Rates (Beta) API from Euronet Worldwide — 1 operation(s) for bid & ask rates (beta).
+- [Euronet Worldwide Central Bank Exchange Rates API](https://apis.io/apis/euronet/euronet-central-bank-exchange-rates-api/) — The Central Bank Exchange Rates API from Euronet Worldwide — 1 operation(s) for central bank exchange rates.
+- [Euronet Worldwide Mid-market Rates API](https://apis.io/apis/euronet/euronet-mid-market-rates-api/) — The Mid-market Rates API from Euronet Worldwide — 6 operation(s) for mid-market rates.
+- [Euronet Worldwide Quote API](https://apis.io/apis/euronet/euronet-quote-api/) — The Quote API from Euronet Worldwide, for quote.
+- [Euronet Worldwide Transaction API](https://apis.io/apis/euronet/euronet-transaction-api/) — The Transaction API from Euronet Worldwide, for transaction.
 
 ### Published properties
 
@@ -115,7 +115,44 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Euronet Agentic Access](https://apis.io/agentic-access/euronet/euronet-agentic-access/)
+- [Euronet Worldwide Agentic Access](https://apis.io/agentic-access/euronet/euronet-agentic-access/)
+
+#### JSON Schema (45)
+
+The data models the API reads and writes.
+
+- [AccountInfoResponse](https://apis.io/schemas/euronet/euronet-account-info-response/)
+- [AlternativeSourceExchangeRateResponse](https://apis.io/schemas/euronet/euronet-alternative-source-exchange-rate-response/)
+- [BidAskResponse](https://apis.io/schemas/euronet/euronet-bid-ask-response/)
+- [Budget Category](https://apis.io/schemas/euronet/euronet-budget-category/)
+- [BudgetCategoryList](https://apis.io/schemas/euronet/euronet-budget-category-list/)
+- [CentralBankExchangeRateResponse](https://apis.io/schemas/euronet/euronet-central-bank-exchange-rate-response/)
+- [ConvertFromResponse](https://apis.io/schemas/euronet/euronet-convert-from-response/)
+- [ConvertToResponse](https://apis.io/schemas/euronet/euronet-convert-to-response/)
+- [CurrencyInfoResponse](https://apis.io/schemas/euronet/euronet-currency-info-response/)
+- [DeleteTransactionResponse](https://apis.io/schemas/euronet/euronet-delete-transaction-response/)
+- [DetailedPaymentItem](https://apis.io/schemas/euronet/euronet-detailed-payment-item/)
+- [EnterpriseAccount](https://apis.io/schemas/euronet/euronet-enterprise-account/)
+- [Expense](https://apis.io/schemas/euronet/euronet-expense/)
+- [Expense Invitation](https://apis.io/schemas/euronet/euronet-expense-invitation/)
+- [ExpenseList](https://apis.io/schemas/euronet/euronet-expense-list/)
+- [Friend](https://apis.io/schemas/euronet/euronet-friend/)
+- [FriendList](https://apis.io/schemas/euronet/euronet-friend-list/)
+- [GetTransactionResponse](https://apis.io/schemas/euronet/euronet-get-transaction-response/)
+- [HistoricRatePeriodResponse](https://apis.io/schemas/euronet/euronet-historic-rate-period-response/)
+- [HistoricRateResponse](https://apis.io/schemas/euronet/euronet-historic-rate-response/)
+- [InvoiceResponse](https://apis.io/schemas/euronet/euronet-invoice-response/)
+- [MonthlyAverageResponse](https://apis.io/schemas/euronet/euronet-monthly-average-response/)
+- [PaymentItemPagedData](https://apis.io/schemas/euronet/euronet-payment-item-paged-data/)
+- [PaymentList](https://apis.io/schemas/euronet/euronet-payment-list/)
+- [PaymentListResponse](https://apis.io/schemas/euronet/euronet-payment-list-response/)
+- …and 20 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Euronet Context](https://apis.io/jsonld/euronet/euronet-context/)
 
 #### Collections (5)
 
@@ -127,26 +164,33 @@ Postman and Open Collection request collections.
 - [Xe.Api.Payments](https://apis.io/collections/euronet/open-xe-payments-api/)
 - [XETA](https://apis.io/collections/euronet/open-xeta-api/)
 
-#### Overlays (3)
+#### Overlays (4)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Euronet Xe Currency Data Overlay](https://apis.io/overlays/euronet/euronet-xe-currency-data-overlay/)
-- [Euronet Xe Mass Payments Overlay](https://apis.io/overlays/euronet/euronet-xe-mass-payments-overlay/)
-- [Euronet Xe Payments Overlay](https://apis.io/overlays/euronet/euronet-xe-payments-overlay/)
+- [Euronet Worldwide Account Api Overlay](https://apis.io/overlays/euronet/euronet-account-api-overlay/)
+- [Euronet Worldwide Xe Currency Data Overlay](https://apis.io/overlays/euronet/euronet-xe-currency-data-overlay/)
+- [Euronet Worldwide Xe Mass Payments Overlay](https://apis.io/overlays/euronet/euronet-xe-mass-payments-overlay/)
+- [Euronet Worldwide Xe Payments Overlay](https://apis.io/overlays/euronet/euronet-xe-payments-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Euronet Worldwide API Rules](https://apis.io/rules/euronet/euronet-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Euronet Authentication](https://apis.io/security/euronet/euronet-authentication/)
-- [Euronet Domain Security](https://apis.io/security/euronet/euronet-domain-security/)
+- [Euronet Worldwide Authentication](https://apis.io/security/euronet/euronet-authentication/)
+- [Euronet Worldwide Domain Security](https://apis.io/security/euronet/euronet-domain-security/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Euronet Rate Limits](https://apis.io/rate-limits/euronet/euronet-rate-limits/)
+- [Euronet Worldwide Rate Limits](https://apis.io/rate-limits/euronet/euronet-rate-limits/)
 
 ## Where to find this API
 
@@ -154,7 +198,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.euronet.com/)
 - [Documentation](https://xecdapi.xe.com/docs/v1/)
-- [API reference](https://app.swaggerhub.com/apis/XE.com)
+- [Getting started](https://developers.xe.com/docs/payments-api/getting-started)
 - [Pricing](https://www.xe.com/xecurrencydata/)
 - [Blog](https://www.xe.com/blog/)
 - [Terms of service](https://www.xe.com/legal/)
@@ -163,18 +207,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 37.7** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 40.3** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 62.5 |
-| Contract quality | 44.3 |
-| Contract governance | 4.5 |
-| Operational transparency | 15.8 |
+| Discoverability | 69.6 |
+| Contract quality | 52.5 |
+| Contract governance | 18.2 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 45.8 |
-| Access clarity | 44.7 |
+| Access clarity | 40.4 |
 
-**Agent readiness 31.5** — agent-ready
+**Agent readiness 32.5** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -185,7 +229,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | verified |
 | Event Surface Described | — |
 | Agent Skills | derived (partial credit) |
@@ -197,8 +241,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 22.3** — Payments
+**Regulatory alignment 17.0** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/euronet/](https://apis.io/providers/euronet/).
 
