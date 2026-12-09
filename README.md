@@ -98,8 +98,8 @@ Everything profiled for Euronet Worldwide is published on APIs.io rather than in
 - [Euronet Worldwide Bid & Ask Rates (Beta) API](https://apis.io/apis/euronet/euronet-bid-ask-rates-beta-api/) — The Bid & Ask Rates (Beta) API from Euronet Worldwide — 1 operation(s) for bid & ask rates (beta).
 - [Euronet Worldwide Central Bank Exchange Rates API](https://apis.io/apis/euronet/euronet-central-bank-exchange-rates-api/) — The Central Bank Exchange Rates API from Euronet Worldwide — 1 operation(s) for central bank exchange rates.
 - [Euronet Worldwide Mid-market Rates API](https://apis.io/apis/euronet/euronet-mid-market-rates-api/) — The Mid-market Rates API from Euronet Worldwide — 6 operation(s) for mid-market rates.
-- [Euronet Worldwide Quote API](https://apis.io/apis/euronet/euronet-quote-api/) — The Quote API from Euronet Worldwide, for quote.
-- [Euronet Worldwide Transaction API](https://apis.io/apis/euronet/euronet-transaction-api/) — The Transaction API from Euronet Worldwide, for transaction.
+- [Euronet Worldwide Quote API](https://apis.io/apis/euronet/euronet-quote-api/) — The Quote API from Euronet Worldwide — 3 operation(s) for quote.
+- [Euronet Worldwide Transaction API](https://apis.io/apis/euronet/euronet-transaction-api/) — The Transaction API from Euronet Worldwide — 2 operation(s) for transaction.
 
 ### Published properties
 
